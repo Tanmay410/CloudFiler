@@ -49,7 +49,7 @@ aws_secret_access_key=YOUR_AWS_SECRET_ACCESS_KEY
    Download the pre-built Docker image from Docker Hub:
 
    ```bash
-   docker pull 555yash555/cloudfiler
+   docker pull tanmay410/cloudfiler
    ```
 
 2. **Start the Application**
